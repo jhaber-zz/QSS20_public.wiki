@@ -67,15 +67,25 @@ When you are done working or want whatever you have edited within a github repos
 # `git status`
 
 ## Brief description
+git status compares your working directory to the main repo or working branch. It lists which files are modified, which files are staged (ready to be committed), and which files are untracked (not yet being tracked by Git). It also shows branch issues like whether you are behind or ahead of the main branch
 
-### [Link to documentation](link here)
+### [Link to documentation](https://git-scm.com/docs/git-status)
 
 ## When to use
+Constantly. When working in git it should be the first and last command you run and if you ran it between every other git command you would not be using it too much. A lot of problems can be prevented or diagnosed with liberal use of git status. 
 
 ## General syntax
+'git status'
+There are flags like -b for branch info and -v for verbose text logs but 95% of the time, just git status is necessary.
 
 ## Example
+git status
+'On branch main
+Your branch is up to date with "origin/main".
 
+nothing to commit, working tree clean'
+
+-- credit Sabin Hart
 
 # `git pull`
 
