@@ -78,27 +78,24 @@ Use when you want to recode according to specific conditions
 #conditions list
 ```python
 conditions = insert_conditions
-```
 
 #what you want to code-to list
-```python
 code_to = ["option_one", "option_two"]
-```
 
 #apply np select
-```python
 np.select(conditions, code_to, default = 'non_violent')
 ```
 
 
 ## Example
+```python
 offense_conditions = [df['is_theft'] & df['METHOD'].isin(['GUN', 'KNIFE']),
                      ~df['is_theft'] & df['METHOD'].isin(['GUN', 'KNIFE'])]
 
 code_to = ["violent theft", "violent other"] 
 
 df["offense_summary"] = np.select(offense_conditions, code_to, default = 'non_violent') #set a default for if neither cond. is true
-
+```
 
 # 'df.apply()'
 credit: Luca D'Ambrosio
