@@ -75,8 +75,8 @@ Use when you want to recode according to specific conditions
 
 ## General syntax
 
-#conditions list
 ```python
+#conditions list
 conditions = insert_conditions
 
 #what you want to code-to list
