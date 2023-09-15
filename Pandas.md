@@ -76,13 +76,19 @@ Use when you want to recode according to specific conditions
 ## General syntax
 
 #conditions list
-`conditions = insert_conditions`
+```python
+conditions = insert_conditions
+```
 
 #what you want to code-to list
-`code_to = ["option_one", "option_two"]`
+```python
+code_to = ["option_one", "option_two"]
+```
 
 #apply np select
-`np.select(conditions, code_to, default = 'non_violent')`
+```python
+np.select(conditions, code_to, default = 'non_violent')
+```
 
 
 ## Example
